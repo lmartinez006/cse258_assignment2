@@ -1,0 +1,338 @@
+enrollment_id,country,delivery,sex,Secretor,pre_rota_sero_iga,post_rota_sero_iga,inf_hispanic,inf_birth_weight
+RB038,Panama,vaginal,Female,Yes,27.9331,24.9401,Hispanic,3.31
+RB078,Panama,vaginal,Female,Yes,0.0304,21.7953,Hispanic,2.9
+RB055,Panama,c-section,Male,Yes,37.6104,17.0841,Hispanic,3.76
+RB097,Panama,vaginal,Male,Yes,2.3981,5.1301,Hispanic,3.313
+RB119,Panama,c-section,Male,Yes,0.8499,8.0139,Hispanic,2.85
+RB151,Panama,c-section,Male,Yes,0.7285,9.7137,Hispanic,3
+RB154,Panama,c-section,Male,Yes,2.0642,6.4354,Hispanic,3.915
+RB149,Panama,vaginal,Female,,23.0094,56.1576,Hispanic,3.23
+RB158,Panama,c-section,Female,Yes,7.8317,39.8264,Hispanic,3.2
+RB168,Panama,vaginal,Female,Yes,5.1604,2.9141,Hispanic,3.175
+RB172,Panama,vaginal,Male,Yes,0.0304,1.3356,Hispanic,3.856
+RB225,Panama,vaginal,Male,Yes,0.425,11.5958,Hispanic,3.276
+RB243,Panama,c-section,Female,Yes,3.2177,22.2809,Hispanic,3.48
+RB246,Panama,c-section,Female,Yes,1.5178,19.1239,Hispanic,2.97
+RB234,Panama,c-section,Male,Yes,9.4102,12.385,Not Hispanic,2.72
+RB258,Panama,vaginal,Male,Yes,0.0304,0.0304,Hispanic,2.63
+RB261,Panama,vaginal,Male,Yes,0.6678,10.6244,Hispanic,2.72
+RB280,Panama,vaginal,Female,Yes,1.3356,8.7423,Hispanic,3.32
+RB287,Panama,vaginal,Female,Yes,0.0304,5.5247,Hispanic,2.73
+RB283,Panama,vaginal,Female,Yes,7.0425,7.8317,Hispanic,3.4
+RB296,Panama,vaginal,Female,Yes,0.0304,5.464,Hispanic,2.81
+RB304,Panama,vaginal,Male,Yes,4.2497,54.2149,Hispanic,3.33
+RB321,Panama,vaginal,Female,Yes,0.0304,1.4571,Hispanic,2.78
+RB337,Panama,vaginal,Male,Yes,3.0963,5.7068,Hispanic,4.01
+RB354,Panama,vaginal,Male,No,1.8213,3.3998,Hispanic,3.42
+RB355,Panama,vaginal,Male,Yes,4.3712,15.1777,Hispanic,3.05
+RB364,Panama,vaginal,Female,Yes,0.7285,11.7779,Hispanic,2.54
+RB365,Panama,vaginal,Male,Yes,0.0304,2.9141,Hispanic,3.44
+RB406,Panama,vaginal,Male,No,24.8915,39.4014,Hispanic,3.86
+RB417,Panama,c-section,Male,Yes,4.1891,18.2133,Hispanic,2.885
+RB418,Panama,vaginal,Female,Yes,0.0304,26.9556,Hispanic,3.68
+RB437,Panama,vaginal,Male,Yes,0.0304,4.1284,Not Hispanic,3.22
+RB448,Panama,vaginal,Female,Yes,0.0304,6.4961,Hispanic,3.63
+RB449,Panama,vaginal,Male,Yes,34.3624,25.3165,Hispanic,4.04
+RB450,Panama,vaginal,Female,Yes,0.9106,14.9349,Hispanic,3.068
+RB460,Panama,vaginal,Female,Yes,16.7562,21.0667,Not Hispanic,3.815
+RB458,Panama,c-section,Female,Yes,0.0304,6.2532,Hispanic,2.813
+RB467,Panama,vaginal,Female,Yes,3.0356,13.4171,Hispanic,2.786
+RB477,Panama,vaginal,Male,Yes,4.6141,0.2428,Hispanic,2.458
+RB478,Panama,vaginal,Male,Yes,0.0304,3.582,Hispanic,2.91
+RB500,Panama,vaginal,Male,Yes,5.8282,29.5055,Hispanic,3.075
+RB504,Panama,vaginal,Male,Yes,18.274,8.0746,Hispanic,3.073
+RB507,Panama,vaginal,Female,Yes,8.9245,47.1724,Hispanic,3.363
+RB490,Panama,c-section,Male,Yes,1.6392,0.0304,Hispanic,2.73
+RB517,Panama,vaginal,Male,Yes,2.732,5.9497,Hispanic,2.695
+RB511,Panama,c-section,Male,Yes,4.5533,12.2029,Hispanic,3.371
+RB520,Panama,vaginal,Male,Yes,,,Hispanic,3.136
+RB519,Panama,vaginal,Female,No,3.4605,29.627,Hispanic,3.056
+RB525,Panama,vaginal,Female,Yes,1.882,3.0963,Hispanic,3.5
+RB527,Panama,vaginal,Male,Yes,5.9497,57.4325,Hispanic,3.295
+RB530,Panama,vaginal,Male,Yes,1.6999,12.4458,Hispanic,3.905
+RB532,Panama,vaginal,Male,Yes,15.7848,19.5489,Hispanic,2.99
+RB537,Panama,vaginal,Female,Yes,11.8994,9.3495,Hispanic,3.454
+RB541,Panama,vaginal,Female,Yes,4.7961,8.3174,Hispanic,3.566
+RB538,Panama,vaginal,Female,Yes,20.9453,17.3026,Hispanic,
+RB539,Panama,vaginal,Male,Yes,17.6061,17.3026,Hispanic,3.329
+RB544,Panama,vaginal,Male,Yes,0.6678,9.1673,Hispanic,2.856
+RB543,Panama,vaginal,Male,Yes,13.235,11.8994,Hispanic,3.84
+RB549,Panama,vaginal,Female,Yes,4.8569,8.8638,Hispanic,3.24
+RB551,Panama,vaginal,Male,Yes,9.1066,35.0909,Hispanic,3.266
+RB558,Panama,vaginal,Female,Yes,6.6175,8.7423,Hispanic,2.983
+RB561,Panama,c-section,Male,Yes,5.2818,1.5178,Hispanic,3.785
+RB562,Panama,c-section,Female,Yes,13.9635,12.385,Hispanic,3.177
+RB563,Panama,vaginal,Male,Yes,1.2749,27.2592,Hispanic,3.13
+RB566,Panama,vaginal,Female,No,4.2497,22.0988,Hispanic,
+RB572,Panama,c-section,Female,No,2.732,12.9315,Hispanic,
+RB576,Panama,,Male,,4.6141,24.9522,Hispanic,3.311
+RB580,Panama,vaginal,Male,Yes,23.8594,11.4744,Hispanic,3.325
+RB582,Panama,vaginal,Female,Yes,5.5247,39.0978,Hispanic,3.92
+RB598,Panama,vaginal,Male,Yes,4.3712,37.8836,Hispanic,3.623
+RB597,Panama,vaginal,Male,Yes,41.8298,55.247,Hispanic,3.184
+RB599,Panama,vaginal,Female,Yes,0.1214,8.1353,Hispanic,3.477
+RB600,Panama,vaginal,Female,Yes,5.2211,8.6209,Hispanic,2.957
+RB608,Panama,vaginal,Male,Yes,1.6999,14.8135,Hispanic,3.764
+RB616,Panama,vaginal,Male,Yes,0.0304,17.849,Hispanic,4.105
+RB637,Panama,vaginal,Male,Yes,5.039,52.6971,Hispanic,3.382
+RB652,Panama,vaginal,Female,Yes,20.2775,8.2567,Hispanic,3.225
+RB665,Panama,c-section,Male,Yes,26.1057,8.4388,Hispanic,3.135
+RB669,Panama,c-section,Male,Yes,2.732,16.8777,Hispanic,
+RB679,Panama,vaginal,Female,No,27.1985,42.6191,Hispanic,2.85
+RB690,Panama,vaginal,Male,Yes,2.3677,16.3313,Hispanic,3.591
+RB698,Panama,vaginal,Female,Yes,1.0928,36.123,Hispanic,2.75
+RB707,Panama,vaginal,Female,,61.6823,69.5747,Hispanic,2.97
+RB705,Panama,vaginal,Male,Yes,8.1353,6.1925,Hispanic,3.592
+RB725,Panama,vaginal,Female,Yes,4.0069,958.2278,Hispanic,2.69
+RB716,Panama,vaginal,Female,Yes,0.9714,18.9418,Hispanic,3.128
+RB728,Panama,vaginal,Female,Yes,,,Hispanic,2.711
+RB734,Panama,vaginal,Female,Yes,3.7034,9.228,Hispanic,3.372
+RB738,Panama,vaginal,Male,No,6.7996,58.8896,Hispanic,3.244
+RB743,Panama,vaginal,Male,Yes,5.039,22.5845,Hispanic,3.46
+RB744,Panama,vaginal,Female,Yes,3.582,5.9497,Hispanic,
+RB070,Panama,vaginal,Female,No,8.6209,6.0711,Hispanic,3.48
+RB088,Panama,vaginal,Female,No,4.9419,83.6778,Not Hispanic,2.767
+RB108,Panama,vaginal,Male,,2.8898,10.4787,Hispanic,3.31
+RB105,Panama,vaginal,Male,Yes,,,Hispanic,
+RB053,Panama,c-section,Male,Yes,8.5481,9.4952,Hispanic,2.72
+RB082,Panama,vaginal,Male,Yes,5.1301,15.2263,Hispanic,2.72
+RB125,Panama,,Female,Yes,2.0642,10.6851,Hispanic,2.903
+RB115,Panama,vaginal,Male,Yes,5.889,0.0304,Hispanic,2.804
+RB112,Panama,vaginal,Female,Yes,3.3391,4.0069,Hispanic,4.006
+RB190,Panama,c-section,Female,,0.0304,19.6096,Hispanic,3.587
+RB081,Panama,vaginal,Female,Yes,2.8534,9.0763,Hispanic,3.719
+RB169,Panama,vaginal,Male,Yes,5.4033,4.6141,Hispanic,3.357
+RB213,Panama,vaginal,Female,Yes,0.0607,14.2671,Hispanic,3.5
+RB247,Panama,c-section,Female,Yes,0.0304,1.1535,Hispanic,2.9
+RB267,Panama,c-section,Female,Yes,0.0304,30.7197,Hispanic,3.07
+RB109,Panama,vaginal,Female,No,4.8265,20.3867,Hispanic,2.78
+RB218,Panama,vaginal,Male,Yes,0.0304,0.7892,Hispanic,2.72
+RB286,Panama,vaginal,Male,Yes,4.4319,9.653,Hispanic,3.23
+RB279,Panama,c-section,Male,Yes,1.0321,5.0997,Hispanic,3.6
+RB264,Panama,c-section,Male,Yes,0.1214,8.9245,Hispanic,3.2
+RB289,Panama,c-section,Male,Yes,2.9141,118.447,Hispanic,3.23
+RB278,Panama,c-section,Male,Yes,4.7961,60.0431,Not Hispanic,2.69
+RB295,Panama,vaginal,Female,Yes,19.9739,14.3885,Hispanic,2.304
+RB309,Panama,vaginal,Male,Yes,0.4857,4.1891,Hispanic,3.36
+RB306,Panama,vaginal,Female,Yes,4.9176,12.0815,Hispanic,3.776
+RB325,Panama,vaginal,Female,Yes,0.3642,5.8282,Hispanic,3.13
+RB380,Panama,c-section,Female,,10.8673,7.6496,Hispanic,3
+RB377,Panama,vaginal,Male,Yes,29.1139,929.1139,Hispanic,2.54
+RB394,Panama,vaginal,Female,Yes,23.9873,1758.2278,Hispanic,3.2
+RB399,Panama,vaginal,Female,Yes,0.6329,330.3797,Hispanic,3.04
+RB397,Panama,vaginal,Male,Yes,121.519,470.8861,Hispanic,2.94
+RB405,Panama,vaginal,Female,Yes,1.7606,13.1135,Not Hispanic,3.51
+RB412,Panama,vaginal,Male,Yes,57.1897,25.0736,Hispanic,3.287
+RB431,Panama,vaginal,Male,Yes,2.6713,17.1812,Hispanic,3.31
+RB440,Panama,vaginal,Female,Yes,1.4571,5.7675,Hispanic,3.384
+RB455,Panama,vaginal,Female,No,1.9427,24.3451,Not Hispanic,3.6
+RB456,Panama,vaginal,Female,Yes,0.0304,10.7458,Not Hispanic,2.86
+RB453,Panama,vaginal,Male,Yes,61.6823,8.0139,Hispanic,3.275
+RB413,Panama,vaginal,Female,Yes,4.7354,91.6128,Hispanic,3.95
+RB422,Panama,vaginal,Female,Yes,2.4892,4.0069,Hispanic,3.07
+RB443,Panama,vaginal,Male,Yes,4.3105,19.0025,Hispanic,3.409
+RB461,Panama,c-section,Male,Yes,9.8959,3.0963,Hispanic,4.77
+RB475,Panama,c-section,Female,Yes,,,Hispanic,3.53
+RB459,Panama,c-section,Female,Yes,5.0997,5.6461,Hispanic,3.023
+RB471,Panama,vaginal,Male,Yes,8.4388,8.0746,Not Hispanic,3.983
+RB470,Panama,vaginal,Male,No,0.3035,1.6392,Hispanic,3.6
+RB497,Panama,vaginal,Female,Yes,0.0304,0.5464,Hispanic,3.196
+RB529,Panama,vaginal,Female,Yes,17.1812,20.8239,Hispanic,3.749
+RB540,Panama,vaginal,Male,Yes,8.5603,8.5603,Not Hispanic,3.086
+RB579,Panama,vaginal,Male,,57.7968,20.9453,Hispanic,3
+RB575,Panama,vaginal,Female,Yes,6.6175,29.5662,Hispanic,3.124
+RB583,Panama,vaginal,Male,Yes,2.1249,50.8151,Hispanic,3.236
+RB625,Panama,vaginal,Female,Yes,4.6141,7.0425,Hispanic,2.556
+RB641,Panama,vaginal,Female,Yes,,,Hispanic,3.369
+RB626,Panama,vaginal,Female,Yes,6.5568,22.888,Hispanic,
+RB633,Panama,vaginal,Male,Yes,9.228,18.6382,Hispanic,3.411
+RB645,Panama,vaginal,Female,Yes,1.882,12.1422,Hispanic,3.875
+RB680,Panama,vaginal,Male,Yes,33.8767,25.7415,Hispanic,3.202
+RB687,Panama,vaginal,Male,Yes,11.0494,61.743,Hispanic,3.094
+RB016,Panama,vaginal,Male,Yes,14.6435,9.4466,Hispanic,3.73
+RB384,Panama,vaginal,Female,Yes,187.3418,254.4304,Hispanic,2.9
+RB090,Peru,vaginal,Male,Yes,7.9531,22.038,Hispanic,3.04
+RB094,Peru,vaginal,Male,Yes,171.9334,23.8594,Hispanic,3.464
+RB122,Peru,vaginal,Male,Yes,12.385,4.3712,Hispanic,3.35
+RB128,Peru,c-section,Male,Yes,0.6678,19.0632,Hispanic,2.995
+RB096,Peru,vaginal,Female,Yes,11.8994,50.7543,Hispanic,2.886
+RB106,Peru,vaginal,Male,Yes,1.3963,10.8673,Hispanic,3.728
+RB121,Peru,vaginal,Male,Yes,22.2202,13.2957,Hispanic,3.25
+RB144,Peru,vaginal,Female,Yes,0.3642,9.228,Hispanic,2.906
+RB155,Peru,vaginal,Male,Yes,2.8534,25.5593,Hispanic,2.786
+RB153,Peru,vaginal,Male,Yes,1.8213,6.4354,Hispanic,3.77
+RB157,Peru,vaginal,Female,Yes,0.6071,9.4709,Hispanic,2.61
+RB162,Peru,c-section,Male,Yes,3.9462,11.6565,Hispanic,3.14
+RB141,Peru,vaginal,Female,Yes,5.4033,18.5775,Hispanic,3.32
+RB160,Peru,vaginal,Male,Yes,31.2054,37.3979,Hispanic,3.33
+RB164,Peru,vaginal,Male,Yes,0.7285,10.6851,Hispanic,3.004
+RB178,Peru,vaginal,Female,Yes,4.6747,1.2749,Hispanic,3.095
+RB183,Peru,vaginal,Female,Yes,1.1535,15.3599,Hispanic,3.23
+RB202,Peru,vaginal,Male,Yes,0.5464,0.3035,Hispanic,3.782
+RB203,Peru,vaginal,Male,Yes,0.0304,1.5785,Hispanic,3.438
+RB198,Peru,vaginal,Female,Yes,0.0304,0.9714,Hispanic,3.03
+RB212,Peru,vaginal,Female,Yes,101.1444,25.3165,Hispanic,3.44
+RB222,Peru,vaginal,Female,Yes,3.7641,10.503,Hispanic,3.67
+RB223,Peru,vaginal,Female,Yes,13.3564,54.0327,Hispanic,3.412
+RB224,Peru,vaginal,Female,Yes,31.1447,4.5533,Hispanic,3.184
+RB235,Peru,vaginal,Male,Yes,4.3712,17.9704,Hispanic,2.882
+RB254,Peru,vaginal,Female,Yes,2.7927,3.582,Hispanic,3.348
+RB244,Peru,vaginal,Female,Yes,4.1891,26.4092,Hispanic,3.35
+RB271,Peru,c-section,Male,Yes,1.9427,68.9676,Hispanic,3.225
+RB265,Peru,vaginal,Female,Yes,38.2479,55.1862,Hispanic,3.228
+RB282,Peru,c-section,Male,Yes,5.9497,4.0677,Hispanic,3.485
+RB297,Peru,vaginal,Female,Yes,3.0963,4.3712,Hispanic,2.916
+RB324,Peru,vaginal,Female,Yes,2.732,4.1891,Hispanic,2.918
+RB330,Peru,vaginal,Male,Yes,9.7744,63.0787,Hispanic,3.826
+RB332,Peru,vaginal,Female,Yes,5.2818,22.888,Hispanic,3.142
+RB347,Peru,vaginal,Female,Yes,4.8569,3.8855,Hispanic,3.596
+RB346,Peru,vaginal,Female,Yes,14.4492,80.5634,Hispanic,3.506
+RB350,Peru,vaginal,Female,Yes,1.2142,11.5958,Hispanic,3.064
+RB612,Peru,vaginal,Female,,14.2063,6.6175,Hispanic,3.905
+RB360,Peru,vaginal,Female,Yes,5.5854,4.7354,Hispanic,2.545
+RB620,Peru,vaginal,Male,Yes,11.6565,9.8352,Hispanic,3.542
+RB617,Peru,vaginal,Male,Yes,4.5533,19.4882,Hispanic,3.932
+RB647,Peru,vaginal,Male,Yes,5.5854,7.8924,Hispanic,2.772
+RB636,Peru,vaginal,Female,Yes,8.0746,9.7744,Hispanic,3.49
+RB649,Peru,vaginal,Female,Yes,8.1353,20.7632,Hispanic,3.07
+RB667,Peru,c-section,Female,Yes,3.2784,35.4552,Hispanic,3.55
+RB664,Peru,vaginal,Male,Yes,2.4284,118.447,Hispanic,3.298
+RB673,Peru,vaginal,Male,Yes,0.0304,4.7961,Hispanic,4.05
+RB675,Peru,vaginal,Female,Yes,2.2463,6.8603,Hispanic,3.684
+RB676,Peru,vaginal,Male,Yes,2.732,8.4388,Hispanic,2.582
+RB697,Peru,vaginal,Male,Yes,2.7927,6.7996,Hispanic,3.18
+RB711,Peru,vaginal,Female,Yes,5.7675,8.6816,Hispanic,3.776
+RB702,Peru,vaginal,Female,Yes,2.8534,28.4734,Hispanic,3.472
+RB717,Peru,vaginal,Female,Yes,22.3416,9.1066,Hispanic,3.542
+RB715,Peru,vaginal,Female,Yes,3.157,4.1891,Hispanic,3.73
+RB719,Peru,vaginal,Male,Yes,9.1066,8.1959,Hispanic,4.3
+RB720,Peru,vaginal,Male,Yes,25.9235,9.7137,Hispanic,3.34
+RB731,Peru,vaginal,Male,Yes,12.6886,19.1847,Hispanic,3.554
+RB740,Peru,vaginal,Female,Yes,13.1742,12.3243,Hispanic,2.894
+RB751,Peru,vaginal,Female,Yes,12.5065,39.2192,Hispanic,3.856
+RB755,Peru,vaginal,Male,No,3.2784,37.5194,Hispanic,3.546
+RB761,Peru,vaginal,Male,Yes,16.2098,6.5568,Hispanic,3.74
+RB763,Peru,vaginal,Female,Yes,13.7207,7.5889,Hispanic,2.8
+RB798,Peru,vaginal,Female,Yes,1.5178,15.4813,Hispanic,3.9
+RB791,Peru,vaginal,Female,Yes,26.1057,51.8472,Hispanic,2.736
+RB800,Peru,vaginal,Male,Yes,1.9427,13.7207,Hispanic,3.026
+RB804,Peru,vaginal,Female,Yes,4.0069,14.0849,Hispanic,3.162
+RB815,Peru,vaginal,Male,Yes,2.4284,8.4996,Hispanic,3.158
+RB839,Peru,vaginal,Male,Yes,40.0085,112.3759,Hispanic,2.85
+RB825,Peru,vaginal,Female,Yes,10.2601,19.6096,Hispanic,2.71
+RB807,Peru,vaginal,Male,Yes,4.2497,23.6773,Hispanic,2.7
+RB824,Peru,vaginal,Female,Yes,4.9783,164.4052,Hispanic,3.32
+RB845,Peru,c-section,Male,Yes,6.3139,19.1239,Hispanic,3.2
+RB840,Peru,vaginal,Female,Yes,1.6392,21.0667,Hispanic,2.884
+RB826,Peru,vaginal,Male,Yes,2.9141,26.8342,Hispanic,4.214
+RB863,Peru,vaginal,Female,Yes,7.5889,21.1274,Hispanic,3.45
+RB865,Peru,c-section,Female,Yes,6.8603,13.9028,Hispanic,3.25
+RB844,Peru,vaginal,Female,Yes,24.8308,27.6235,Hispanic,3.45
+RB880,Peru,vaginal,Female,Yes,13.5385,46.7474,Hispanic,3.382
+RB856,Peru,vaginal,Male,Yes,6.2532,18.3347,Hispanic,3.41
+RB866,Peru,vaginal,Female,Yes,3.0356,8.3174,Hispanic,2.58
+RB869,Peru,vaginal,Female,No,0.7285,68.5427,Hispanic,3.374
+RB882,Peru,vaginal,Female,Yes,6.7389,12.5672,Hispanic,2.95
+RB887,Peru,vaginal,Female,Yes,7.2246,16.4527,Hispanic,2.932
+RB870,Peru,vaginal,Male,Yes,1.2749,10.6244,Hispanic,3.12
+RB875,Peru,vaginal,Male,Yes,2.7927,8.8031,Hispanic,3.51
+RB877,Peru,vaginal,Female,Yes,5.6461,15.6634,Hispanic,3.022
+RB894,Peru,vaginal,Female,Yes,2.9748,13.1135,Hispanic,3.086
+RB897,Peru,vaginal,Female,Yes,18.0918,52.1507,Hispanic,3.552
+RB898,Peru,vaginal,Male,Yes,6.0104,12.7493,Hispanic,3.462
+RB899,Peru,vaginal,Male,Yes,3.0963,59.011,Hispanic,2.78
+RB904,Peru,vaginal,Female,Yes,1.3963,12.5672,Hispanic,3.226
+RB906,Peru,vaginal,Male,,2.5499,6.6782,Hispanic,3.088
+RB124,Peru,vaginal,Male,Yes,6.3746,42.6191,Hispanic,3.9
+RB117,Peru,vaginal,Male,Yes,,,Hispanic,3.97
+RB135,Peru,vaginal,Female,Yes,6.0711,23.9201,Hispanic,3.632
+RB139,Peru,vaginal,Male,Yes,3.4605,26.8949,Hispanic,3.16
+RB166,Peru,vaginal,Female,Yes,0.0304,1.4571,Hispanic,3.7
+RB211,Peru,vaginal,Male,Yes,3.157,22.1595,Hispanic,3.248
+RB215,Peru,vaginal,Female,Yes,6.0104,20.2775,Hispanic,3.381
+RB227,Peru,vaginal,Male,Yes,6.0104,6.6175,Hispanic,3.902
+RB238,Peru,vaginal,Female,Yes,0.0304,3.7034,Hispanic,3.588
+RB240,Peru,vaginal,Male,,5.2818,7.5889,Hispanic,3.02
+RB269,Peru,vaginal,Female,,37.4587,44.4404,Hispanic,3.258
+RB239,Peru,vaginal,Female,Yes,11.0494,11.8386,Hispanic,4.32
+RB285,Peru,vaginal,Female,Yes,6.5568,3.4605,Hispanic,3.4
+RB308,Peru,vaginal,Female,Yes,1.2749,6.0104,Hispanic,2.952
+RB338,Peru,vaginal,Female,Yes,2.1249,3.4605,Hispanic,3.076
+RB316,Peru,vaginal,Female,Yes,3.8855,12.3243,Hispanic,2.86
+RB352,Peru,vaginal,Female,Yes,0.0607,0.7285,Hispanic,3.152
+RB605,Peru,vaginal,Female,Yes,7.5282,45.1689,Hispanic,3.258
+RB339,Peru,c-section,Female,Yes,3.0356,3.4605,Hispanic,3.375
+RB610,Peru,vaginal,Female,Yes,55.5505,5.5854,Hispanic,3.184
+RB660,Peru,vaginal,Female,Yes,8.8031,7.9531,Hispanic,2.882
+RB678,Peru,vaginal,Male,Yes,10.5637,36.548,Hispanic,4.128
+RB682,Peru,vaginal,Female,Yes,2.7927,2.3677,Hispanic,3.63
+RB683,Peru,vaginal,Female,Yes,7.4675,3.8248,Hispanic,3.07
+RB684,Peru,vaginal,Female,Yes,0.9714,24.7094,Hispanic,3.604
+RB685,Peru,vaginal,Male,Yes,2.4284,5.464,Hispanic,3.582
+RB688,Peru,vaginal,Male,Yes,1.7606,8.3781,Hispanic,3.802
+RB691,Peru,vaginal,Female,Yes,7.6496,5.1604,Hispanic,3.225
+RB704,Peru,vaginal,Female,No,3.2784,3.9462,Hispanic,3.746
+RB718,Peru,vaginal,Female,Yes,7.5889,26.2878,Hispanic,2.964
+RB714,Peru,vaginal,Female,Yes,7.0425,8.0139,Hispanic,2.776
+RB733,Peru,vaginal,Male,Yes,19.3061,10.503,Hispanic,3.6
+RB790,Peru,vaginal,Male,Yes,1.3356,4.5533,Hispanic,3.9
+RB792,Peru,c-section,Female,Yes,45.5939,28.0484,Hispanic,3.625
+RB834,Peru,vaginal,Female,Yes,8.8638,12.1422,Hispanic,3.398
+RB813,Peru,vaginal,Male,Yes,7.7103,18.2133,Hispanic,2.64
+RB730,Peru,vaginal,Female,Yes,8.7423,11.8386,Hispanic,3.02
+RB874,Peru,vaginal,Male,Yes,16.7562,23.1309,Hispanic,2.903
+RB901,Peru,vaginal,Female,Yes,3.8855,16.7562,Hispanic,3.027
+RB908,Peru,vaginal,Male,Yes,4.9783,5.9497,Hispanic,2.83
+RB025,US,vaginal,Female,Yes,0.9835,25.6868,Not Hispanic,2.75
+RB080,US,vaginal,Female,Yes,0.8499,18.0918,Hispanic,3.2
+RB093,US,c-section,Male,Yes,1.7181,2.9323,Hispanic,3.58
+RB110,US,c-section,Male,Yes,0.0304,25.9843,Not Hispanic,3
+RB143,US,vaginal,Male,No,7.4856,4.9783,Not Hispanic,3.7
+RB137,US,vaginal,Male,Yes,39.5228,29.8697,Hispanic,3.7
+RB201,US,c-section,Male,Yes,5.3972,8.0928,Not Hispanic,4.7
+RB207,US,vaginal,Female,,5.3972,6.6478,Not Hispanic,2.9
+RB199,US,vaginal,Female,No,3.843,25.6989,Not Hispanic,2.8
+RB206,US,vaginal,Female,Yes,15.4873,37.8411,Hispanic,3.3
+RB236,US,vaginal,Male,Yes,1.0321,1.7546,Hispanic,3.5
+RB217,US,vaginal,Female,Yes,0.3096,2.9323,Hispanic,3.7
+RB219,US,vaginal,Female,Yes,10.9341,13.5932,Not Hispanic,3.8
+RB253,US,vaginal,Male,Yes,1.1474,14.8438,Not Hispanic,3.305
+RB277,US,vaginal,Male,Yes,5.8525,0.5039,Not Hispanic,3.26
+RB266,US,vaginal,Male,No,0.5768,1.4146,Not Hispanic,3.3
+RB165,US,vaginal,Female,Yes,0.3522,2.3616,Not Hispanic,3.5
+RB193,US,c-section,Male,Yes,2.5499,1.9427,Not Hispanic,3
+RB291,US,c-section,Female,No,0.0304,14.8742,Not Hispanic,3.43
+RB276,US,vaginal,Male,Yes,1.0685,1.2203,Hispanic,3.31
+RB242,US,vaginal,Male,No,0.9471,47.5427,Hispanic,3.7
+RB252,US,vaginal,Male,No,0.085,0.5403,Not Hispanic,3.9
+RB298,US,,Male,Yes,8.5603,14.5099,Not Hispanic,
+RB294,US,c-section,Male,,2.4284,15.4206,Not Hispanic,3.6
+RB342,US,c-section,Female,No,0.1214,14.6313,Not Hispanic,2.49
+RB353,US,c-section,Male,No,0.0304,1.6392,Hispanic,3.3
+RB361,US,c-section,Male,Yes,1.5785,9.2888,Hispanic,3.8
+RB366,US,vaginal,Male,Yes,0.0304,2.732,Not Hispanic,3.6
+RB367,US,c-section,Female,Yes,0.0304,0.1214,Not Hispanic,3.4
+RB371,US,c-section,Male,Yes,1.5785,4.6141,Hispanic,3.6
+RB379,US,vaginal,Female,,0.3642,12.2636,Hispanic,3.2
+RB381,US,vaginal,Female,Yes,0.9106,16.1491,Hispanic,3.3
+RB386,US,c-section,Male,Yes,0.0304,10.0173,Hispanic,3.5
+RB087,US,c-section,Female,Yes,0.1943,0.601,Hispanic,2.98
+RB161,US,c-section,Male,No,8.5481,7.6374,Not Hispanic,3.3
+RB186,US,vaginal,Female,No,0.0607,32.6018,Not Hispanic,3.6
+RB208,US,c-section,Female,Yes,0.2732,0.8439,Not Hispanic,3.2
+RB214,US,vaginal,Male,Yes,3.6487,5.3183,Hispanic,3.8
+RB182,US,vaginal,Female,Yes,0.7285,10.5941,Not Hispanic,2.9
+RB185,US,vaginal,Female,Yes,9.5316,43.4569,Not Hispanic,
+RB241,US,vaginal,Female,Yes,0.1214,0.0607,Hispanic,3.1
+RB284,US,c-section,Male,Yes,1.7909,2.0946,Not Hispanic,3.66
+RB249,US,vaginal,Female,Yes,3.0416,0.7285,Hispanic,4.2
+RB290,US,vaginal,Male,,13.8421,12.2029,Hispanic,4.28
+RB315,US,vaginal,Male,No,,,Not Hispanic,3
+RB314,US,vaginal,Female,No,36.7089,182.2785,Not Hispanic,2.78
+RB341,US,c-section,Male,No,1.2749,6.5568,Not Hispanic,2.76
+RB359,US,vaginal,Male,Yes,,,Not Hispanic,2.1
+RB368,US,vaginal,Male,Yes,2.4284,5.889,Not Hispanic,3.05
+RB372,US,vaginal,Female,Yes,0.0304,1.8213,Hispanic,3.82
+RB375,US,vaginal,Female,Yes,0.0304,10.1387,Not Hispanic,3.8
+RB383,US,vaginal,Male,Yes,,,Hispanic,3.49
+RB390,US,c-section,Male,Yes,0.6329,188.6076,Hispanic,2.75
